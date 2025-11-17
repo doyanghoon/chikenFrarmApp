@@ -1,0 +1,170 @@
+<resources>
+    <string name="app_name">sweetAi</string>
+    <string name="app_username">Username</string>
+    <string name="app_passworld">Passworld</string>
+    <string name="app_login">Login</string>
+    <string name="app_language">language</string>
+
+    <string name="operation_Set_Start_Point">SET START POINT</string>
+    <string name="operation_start">START</string>
+    <string name="operation_pause">PAUSE</string>
+    <string name="operation_continue">CONTINUE</string>
+    <string name="operation_end">END</string>
+    <string name="operation_startScan">START SCAN</string>
+    <string name="operation_endScan">END SCAN</string>
+    <string name="operation_plan">PLAN</string>
+    <string name="operation_border">DRAW BORDER</string>
+    <string name="operation_obstacles">DRAW OBSTACLES</string>
+    <string name="operation_save">SAVE</string>
+    <string name="motorOn">ENABLE</string>
+
+    <string name="operation_edit">EDIT</string>
+    <string name="operation_drivingMode">DRIVING MODE</string>
+    <string name="running_state">RUNNING STATE</string>
+    <string name="feedback_log">FEEDBACK LOG</string>
+
+    <string name="request_failed">Request failed!</string>
+    <string name="no_moment">No data available at the moment!</string>
+    <string name="save_suceess">Saved successfully!</string>
+    <string name="login_error">Login failed!</string>
+    <string name="login_succeeded">Login succeeded!</string>
+    <string name="new_input">Please enter your account and password!</string>
+    <string name="map_empty">The map name cannot be empty!</string>
+    <string name="map_isPas">Entered passwords differ!!</string>
+    <string name="plan">Please draw at least the border first!</string>
+    <string name="draw_plan">Please draw borders and obstacles before planning!</string>
+    <string name="range">Out of range!</string>
+    <string name="range_value">Please enter the correct range value!</string>
+
+    <string name="my_device">my device</string>
+    <string name="cancel">cancel</string>
+    <string name="sure">sure</string>
+    <string name="map_name">Please enter the map name...</string>
+    <string name="is_map">The device does not match the current map. Should it be set to the current map?</string>
+
+    <string name="change_psd">Please enter old password!</string>
+    <string name="change_newPsd">Please enter a new password!</string>
+    <string name="change_newPsdAgain">Please enter the password again!</string>
+
+    <string name="modify">Modified successfully!</string>
+
+    <string name="account_number">ACCOUNT NUMBER：</string>
+    <string name="language_switching">LANGUAGE SWITCHING</string>
+    <string name="change_password">CHANGE PASSWORD</string>
+    <string name="log_out">LOG OUT</string>
+
+    <string name="loading">Loading in progress...</string>
+
+    <string name="successfully_planned">Successfully planned!</string>
+    <string name="operation_failed">operation failed!</string>
+    <string name="format_error">format error!</string>
+
+
+    <string name="Planning_parameters">Planning parameters</string>
+    <string name="Vehicle_width">Vehicle width:</string>
+    <string name="Distance_from_the_edge">Distance from the edge:</string>
+    <string name="line_space">line space:</string>
+    <string name="minimum_turning_radius">minimum turning radius:</string>
+
+    <string name="Event_Name">NAME</string>
+    <string name="Event_content">CONTENT</string>
+    <string name="time">TIME</string>
+
+
+    <string name="memory_footprint">memory footprint:</string>
+    <string name="Battery_BMS">Battery BMS:</string>
+    <string name="position_information">position information:</string>
+    <string name="position">position:</string>
+    <string name="Left_motor">Left motor:</string>
+    <string name="Right_motor">Right motor:</string>
+    <string name="quantity_of_electricity">quantity of electricity:</string>
+    <string name="voltage">voltage:</string>
+    <string name="electric_current">electric current:</string>
+    <string name="total_power">total power:</string>
+    <string name="MOS_temperature">MOS temperature:</string>
+    <string name="maximum_temperature">maximum temperature:</string>
+    <string name="minimum_temperature">minimum temperature:</string>
+    <string name="BMS_system_status">BMS system status:</string>
+    <string name="BMS_single_string_maximum_voltage">BMS Single String Vmax:</string>
+    <string name="BMS_single_string_minimum_voltage">BMS Single String Vmin:</string>
+    <string name="speed">speed:</string>
+    <string name="state">state:</string>
+    <string name="temperature">temperature:</string>
+    <string name="humidity">humidity:</string>
+    <string name="nh3">nh3:</string>
+    <string name="co2">co2:</string>
+    <string name="h2s">h2s:</string>
+
+    <string name="Old_password">Old password</string>
+    <string name="new_password">New Password</string>
+    <string name="new1_password">Confirm new password</string>
+
+    <string name="Starting_please_wait">Starting, please wait...</string>
+
+    <string name="drawing_borders_ing">DRAWING BORDERS ING</string>
+    <string name="drawing_obstacles_ing">DRAWING OBSTACLES ING</string>
+
+    <string name="control_timeout">Control timeout!</string>
+
+
+    <string name="Tips">Tips</string>
+
+    <string name="err_message1">Server returned error: 502 Bad Gateway</string>
+    <string name="Setting_successful">Setting successful！</string>
+    <string name="Setting_err">Setting failed！</string>
+    <string name="Map_format_error">Map format error！</string>
+    <string name="Map_download_failed">Map download failed！</string>
+    <string name="map_duplicate">Duplicate map name uploaded!</string>
+
+    <string name="start_framing">Start drawing borders</string>
+    <string name="start_drawing_obstacles">Start drawing obstacles</string>
+    <string name="Start_scanning_the_map">Start scanning the map and distribute it</string>
+    <string name="construction_process">In the construction process...</string>
+    <string name="scanning_map">Successfully started scanning the map!</string>
+    <string name="Failed_scanning_map">Failed to start scanning the map!</string>
+    <string name="Frequent_operation">Frequent operation！</string>
+    <string name="Scan_completed_successfully">Scan completed successfully!</string>
+    <string name="Scan_completed_failed">Scan completed failed!</string>
+    <string name="Set_distribution">Set starting point for distribution</string>
+    <string name="Successfully_starting_point">Successfully set starting point!</string>
+    <string name="error_starting_point">Failed to set starting point!</string>
+    <string name="Start_issuing">Start issuing</string>
+    <string name="Startup_successful">Startup successful！</string>
+    <string name="Startup_failed">Startup failed!</string>
+    <string name="Suspend_distribution">Suspend distribution</string>
+    <string name="Pause_successful">Pause successful!</string>
+    <string name="Pause_failed">Pause failed!</string>
+    <string name="Continue_distribute">Continue to distribute</string>
+    <string name="Continue_succeed">Continue to succeed!</string>
+    <string name="Continue_error">Continue to fail!</string>
+    <string name="End_distribution">End distribution</string>
+    <string name="End_successfully">End successfully!</string>
+    <string name="End_failed">End failed!</string>
+    <string name="Upward_issuance">Upward issuance</string>
+    <string name="Ascending_successfully">Ascending successfully！</string>
+    <string name="Rise_failed">Rise failed！</string>
+    <string name="Keep_issuing">Keep issuing</string>
+    <string name="Maintain_success">Maintain success!</string>
+    <string name="Keep_failing">Keep failing!</string>
+    <string name="Decreased_issuance">Decreased issuance</string>
+    <string name="Successfully_descended">Successfully descended！</string>
+    <string name="error_descended">Decline failed!</string>
+    <string name="Start_motor_issue">Start the motor and issue</string>
+    <string name="Successfully_started_motor">Successfully started the motor!</string>
+    <string name="Faile_start_motor">Failed to start the motor!</string>
+    <string name="Stop_motor_issuing">Stop the motor from issuing</string>
+    <string name="Successfully_stopped_motor">Successfully stopped the motor!</string>
+    <string name="Stop_motor_failed">Stop motor failed!</string>
+    <string name="range_plan">Please enter the range of 0.2-2.0 (m)</string>
+    <string name="range1_plan">Keep up to two decimal places</string>
+    <string name="range2_plan">Please enter a valid number</string>
+    <string name="Planning_failed">Planning failed!</string>
+    <string name="Save_failed">Save failed！</string>
+    <string name="Modification_failed">Modification failed!</string>
+    <string name="End_successfully1">Enable success!</string>
+    <string name="End_failed1">Enable failure!</string>
+
+    <string name="draw_border_obstacle">Please edit the border or obstacle firs!</string>
+
+
+</resources>

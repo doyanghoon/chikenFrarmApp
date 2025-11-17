@@ -1,0 +1,165 @@
+<resources>
+    <string name="app_name">sweetAi</string>
+    <string name="app_username">사용자 이름</string>
+    <string name="app_passworld">암호</string>
+    <string name="app_login">로그인</string>
+    <string name="app_language">언어</string>
+
+    <string name="operation_Set_Start_Point">시작점 설정</string>
+    <string name="operation_start">시작</string>
+    <string name="operation_pause">일시 중지</string>
+    <string name="operation_continue">계속</string>
+    <string name="operation_end">끝</string>
+    <string name="operation_startScan">검색 시작</string>
+    <string name="operation_endScan">검색 종료</string>
+    <string name="operation_plan">노선 계획</string>
+    <string name="operation_border">테두리를 그리다</string>
+    <string name="operation_obstacles">장애물을 그리다</string>
+    <string name="operation_save">저장</string>
+
+    <string name="operation_edit">편집 모드</string>
+    <string name="operation_drivingMode">운전 모드</string>
+    <string name="running_state">실행 상태</string>
+    <string name="feedback_log">피드백 로그</string>
+
+
+
+    <string name="request_failed">요청 실패!</string>
+    <string name="save_suceess">저장 성공！</string>
+    <string name="login_error">로그인 실패!</string>
+    <string name="login_succeeded">로그인 성공!</string>
+    <string name="new_input">계좌번호와 비밀번호를 입력하세요!</string>
+    <string name="plan">먼저 테두리라도 그려주세요!</string>
+    <string name="draw_plan">테두리와 장애물을 먼저 그린 후 계획하세요!</string>
+    <string name="range">범위 밖!</string>
+    <string name="map_empty">맵 이름은 비워둘 수 없습니다!</string>
+    <string name="map_isPas">두 번 입력한 암호가 일치하지 않습니다.!</string>
+    <string name="range_value">정확한 범위 값을 입력하십시오!</string>
+
+    <string name="my_device">내 장치</string>
+    <string name="cancel">취소</string>
+    <string name="sure">확인</string>
+    <string name="map_name">지도 이름을 입력하세요...</string>
+    <string name="is_map">장치가 현재 맵과 일치하지 않습니다. 현재 맵으로 설정하시겠습니까?</string>
+
+    <string name="change_psd">이전 암호를 입력하십시오!</string>
+    <string name="change_newPsd">새 암호를 입력하십시오!</string>
+    <string name="change_newPsdAgain">비밀번호를 다시 입력하십시오!</string>
+
+    <string name="modify">수정 성공!</string>
+
+    <string name="account_number">계정：</string>
+    <string name="language_switching">언어 전환</string>
+    <string name="change_password">암호 수정</string>
+    <string name="log_out">로그아웃</string>
+
+    <string name="loading">로드 중...</string>
+
+    <string name="successfully_planned">계획 성공!</string>
+    <string name="operation_failed">작업 실패!</string>
+    <string name="format_error">형식 오류!</string>
+
+    <string name="Planning_parameters">계획 매개변수</string>
+    <string name="Vehicle_width">차폭:</string>
+    <string name="Distance_from_the_edge">이변 거리:</string>
+    <string name="line_space">행 간격:</string>
+    <string name="minimum_turning_radius">최소 회전 반지름:</string>
+
+    <string name="Event_Name">이벤트 이름</string>
+    <string name="Event_content">이벤트 내용</string>
+    <string name="time">시간</string>
+
+    <string name="memory_footprint">메모리 사용량:</string>
+    <string name="Battery_BMS">배터리 BMS:</string>
+    <string name="position_information">위치 정보:</string>
+    <string name="position">포지셔닝 모드:</string>
+    <string name="Left_motor">좌전기:</string>
+    <string name="Right_motor">오른쪽 모터:</string>
+    <string name="quantity_of_electricity">전력:</string>
+    <string name="voltage">전압:</string>
+    <string name="electric_current">전류:</string>
+    <string name="total_power">총 전력:</string>
+    <string name="MOS_temperature">mos 온도:</string>
+    <string name="maximum_temperature">최고 온도:</string>
+    <string name="minimum_temperature">최저 온도:</string>
+    <string name="BMS_system_status">BMS 시스템 상태:</string>
+    <string name="BMS_single_string_maximum_voltage">BMS 단일 직렬 최고 전압:</string>
+    <string name="BMS_single_string_minimum_voltage">BMS 단일 직렬 최소 전압:</string>
+    <string name="speed">속도:</string>
+    <string name="state">상태:</string>
+    <string name="temperature">온도:</string>
+    <string name="humidity">습도:</string>
+    <string name="nh3">암모니아 가스:</string>
+    <string name="co2">이산화탄소:</string>
+    <string name="h2s">황화수소:</string>
+    <string name="motorOn">에너지 사용</string>
+    <string name="End_successfully1">성공시키다！</string>
+
+    <string name="Old_password">이전 암호</string>
+    <string name="new_password">새 암호</string>
+    <string name="new1_password">새 암호 확인</string>
+
+    <string name="Starting_please_wait">시작 중입니다. 잠시 기다려 주십시오...</string>
+
+    <string name="Tips">따뜻한 힌트</string>
+
+    <string name="err_message1">서버 반환 오류: 502 Bad Gateway</string>
+    <string name="no_moment">데이터 없음!</string>
+    <string name="Setting_successful">설정 성공！</string>
+    <string name="Setting_err">설정 실패！</string>
+    <string name="Map_format_error">지도 형식 오류！</string>
+    <string name="Map_download_failed">지도 다운로드 실패！</string>
+    <string name="start_framing">테두리 그리기 시작합니다.</string>
+    <string name="start_drawing_obstacles">장애물을 그리기 시작하다</string>
+    <string name="Start_scanning_the_map">지도 아래 스캔 시작</string>
+    <string name="construction_process">건도 중...</string>
+    <string name="scanning_map">지도 스캔 시작 성공!</string>
+    <string name="Failed_scanning_map">지도 스캔 시작 실패!</string>
+    <string name="Frequent_operation">운영 빈도!</string>
+    <string name="Scan_completed_successfully">스캔 완료!</string>
+    <string name="Scan_completed_failed">스캔 종료 실패!</string>
+    <string name="Set_distribution">시작점 하단 설정</string>
+    <string name="Successfully_starting_point">시작점 설정 성공!</string>
+    <string name="error_starting_point">시작점 설정 실패!</string>
+    <string name="Start_issuing">다음 시작</string>
+    <string name="Startup_successful">시작 성공！</string>
+    <string name="Startup_failed">부팅 실패!</string>
+    <string name="Suspend_distribution">발송을 잠시 중지하다.</string>
+    <string name="Pause_successful">일시정지 성공!</string>
+    <string name="Pause_failed">일시 중지 실패!</string>
+    <string name="Continue_distribute">계속 발송</string>
+    <string name="Continue_succeed">계속 성공！</string>
+    <string name="Continue_error">계속 실패！</string>
+    <string name="End_distribution">끝맺음</string>
+    <string name="End_successfully">끝 성공!</string>
+    <string name="End_failed">끝 실패!</string>
+    <string name="End_failed1">실패 가능!</string>
+    <string name="Upward_issuance">오르내리다</string>
+    <string name="Ascending_successfully">상승 성공!</string>
+    <string name="Rise_failed">상승 실패！</string>
+    <string name="Keep_issuing">하발 유지</string>
+    <string name="Maintain_success">성공 유지!</string>
+    <string name="Keep_failing">실패 유지!</string>
+    <string name="Decreased_issuance">하강하발</string>
+    <string name="Successfully_descended">하강 성공!</string>
+    <string name="error_descended">하강 실패!</string>
+    <string name="Start_motor_issue">전기 기계를 켜서 송신하다.</string>
+    <string name="Successfully_started_motor">모터 켜기 성공!</string>
+    <string name="Faile_start_motor">모터 켜기 실패!</string>
+    <string name="Stop_motor_issuing">모터 다운을 멈추다</string>
+    <string name="Successfully_stopped_motor">모터 정지 성공!</string>
+    <string name="Stop_motor_failed">모터 정지 실패!</string>
+    <string name="range_plan">범위 0.2 - 2.0 (m) 을 입력하십시오.</string>
+    <string name="range1_plan">최대 두 자리 소수점 유지</string>
+    <string name="range2_plan">올바른 숫자를 입력하십시오.</string>
+    <string name="Planning_failed">계획 실패!</string>
+    <string name="Save_failed">저장 실패！</string>
+    <string name="Modification_failed">수정 실패!</string>
+    <string name="map_duplicate">맵 이름 중복 업로드!</string>
+
+    <string name="drawing_borders_ing">테두리를 그리다 ING</string>
+    <string name="drawing_obstacles_ing">장애물 그리기 ING</string>
+    <string name="control_timeout">제어 시간 초과!</string>
+
+    <string name="draw_border_obstacle">테두리나 장애물을 먼저 편집하십시오!</string>
+</resources>

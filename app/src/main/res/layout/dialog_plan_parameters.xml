@@ -1,0 +1,338 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/dilogbackground"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:text="@string/Planning_parameters"
+        android:textColor="@color/black"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <!-- 车宽度 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:layout_marginEnd="10dp"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="0.5"
+                android:textColor="@color/black"
+                android:gravity="end"
+                android:text="@string/Vehicle_width"
+                android:textSize="18sp" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="0.5"
+                android:text="※"
+                android:textColor="@color/red"
+                android:textSize="24sp" />
+        </LinearLayout>
+
+
+        <Button
+            android:id="@+id/btnDecreaseCarWidth1"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:backgroundTint="@color/lightBlue"
+            android:text="——"
+            android:textColor="@color/black" />
+
+        <EditText
+            android:id="@+id/etCarWidth1"
+            android:layout_width="60dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:maxLines="1"
+            android:inputType="numberDecimal"
+            android:text="1.00" />
+
+        <Button
+            android:id="@+id/btnIncreaseCarWidth1"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:backgroundTint="@color/lightBlue"
+            android:text="+"
+            android:textColor="@color/black" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="5dp"
+            android:textColor="@color/black"
+            android:text="m"
+            android:textSize="18sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:layout_marginEnd="10dp"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="0.5"
+                android:textColor="@color/black"
+                android:gravity="end"
+                android:text="@string/Distance_from_the_edge"
+                android:textSize="18sp" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="0.5"
+                android:text="※"
+                android:textColor="@color/red"
+                android:textSize="24sp" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnDecreaseCarWidth2"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:backgroundTint="@color/lightBlue"
+            android:text="——"
+            android:textColor="@color/black" />
+
+        <EditText
+            android:id="@+id/etCarWidth2"
+            android:layout_width="60dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:maxLines="1"
+            android:inputType="numberDecimal"
+            android:text="0.85" />
+
+        <Button
+            android:id="@+id/btnIncreaseCarWidth2"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:backgroundTint="@color/lightBlue"
+            android:text="+"
+            android:textColor="@color/black" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/black"
+            android:layout_marginStart="5dp"
+            android:text="m"
+            android:textSize="18sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:layout_marginEnd="10dp"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="0.5"
+                android:gravity="end"
+                android:text="@string/line_space"
+                android:textColor="@color/black"
+                android:textSize="18sp" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="0.5"
+                android:text="※"
+                android:textColor="@color/red"
+                android:textSize="24sp" />
+
+        </LinearLayout>
+
+
+        <Button
+            android:id="@+id/btnDecreaseCarWidth3"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:backgroundTint="@color/lightBlue"
+            android:text="——"
+            android:textColor="@color/black" />
+
+        <EditText
+            android:id="@+id/etCarWidth3"
+            android:layout_width="60dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:maxLines="1"
+            android:inputType="numberDecimal"
+            android:text="0.91" />
+
+        <Button
+            android:id="@+id/btnIncreaseCarWidth3"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:backgroundTint="@color/lightBlue"
+            android:text="+"
+            android:textColor="@color/black" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/black"
+            android:layout_marginStart="5dp"
+            android:text="m"
+            android:textSize="18sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:layout_marginEnd="10dp"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="0.5"
+                android:textColor="@color/black"
+                android:gravity="end"
+                android:text="@string/minimum_turning_radius"
+                android:textSize="18sp" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="0.5"
+                android:text="※"
+                android:textColor="@color/red"
+                android:textSize="24sp" />
+        </LinearLayout>
+
+
+        <Button
+            android:id="@+id/btnDecreaseCarWidth4"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:backgroundTint="@color/lightBlue"
+            android:text="——"
+            android:textColor="@color/black" />
+
+        <EditText
+            android:id="@+id/etCarWidth4"
+            android:layout_width="60dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:inputType="numberDecimal"
+            android:maxLines="1"
+            android:text="0.40" />
+
+        <Button
+            android:id="@+id/btnIncreaseCarWidth4"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:backgroundTint="@color/lightBlue"
+            android:text="+"
+            android:textColor="@color/black" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/black"
+            android:layout_marginStart="5dp"
+            android:text="m"
+            android:textSize="18sp" />
+    </LinearLayout>
+
+    <!-- 其他输入框类似 carWidth -->
+
+    <!-- 方向选择 -->
+    <!--    <LinearLayout-->
+    <!--        android:layout_width="match_parent"-->
+    <!--        android:layout_height="wrap_content"-->
+    <!--        android:orientation="horizontal"-->
+    <!--        android:gravity="center_vertical"-->
+    <!--        android:paddingTop="8dp">-->
+    <!--        -->
+    <!--        <TextView-->
+    <!--            android:layout_width="wrap_content"-->
+    <!--            android:layout_height="wrap_content"-->
+    <!--            android:textSize="18sp"-->
+    <!--            android:text="路线朝向 " />-->
+    <!--        <TextView-->
+    <!--            android:layout_width="0dp"-->
+    <!--            android:layout_height="wrap_content"-->
+    <!--            android:layout_weight="1"-->
+    <!--            android:textSize="24sp"-->
+    <!--            android:textColor="@color/red"-->
+    <!--            android:text="※" />-->
+
+    <!--        <Spinner-->
+    <!--            android:id="@+id/spinnerDirection"-->
+    <!--            android:layout_width="0dp"-->
+    <!--            android:layout_height="wrap_content"-->
+    <!--            android:layout_weight="1"/>-->
+    <!--    </LinearLayout>-->
+
+    <!-- 按钮 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="10dp"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnCancel"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="30dp"
+            android:layout_marginEnd="30dp"
+            android:layout_weight="1"
+            android:backgroundTint="@color/grey"
+            android:text="@string/cancel" />
+
+        <Button
+            android:id="@+id/btnConfirm"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="30dp"
+            android:layout_marginStart="30dp"
+            android:layout_weight="1"
+            android:backgroundTint="@color/blue"
+            android:text="@string/sure" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,866 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:gravity="center_horizontal">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <TableLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="10dp">
+
+            <ScrollView
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1">
+
+            <TableLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:stretchColumns="1">
+
+                <TableRow>
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_weight="0.3"
+                        android:gravity="right"
+                        android:padding="5dp"
+                        android:text="@string/memory_footprint"
+                        android:textColor="#000000"
+                        android:textSize="14sp" />
+
+                    <TextView
+                        android:id="@+id/memory"
+                        android:layout_width="0dp"
+                        android:layout_weight="0.7"
+                        android:padding="5dp"
+                        android:text="/"
+                        android:textColor="#06D157"
+                        android:textSize="14sp" />
+
+
+                </TableRow>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="2dp"
+                    android:layout_marginBottom="6dp"
+                    android:background="#BEBEBE" />
+
+                <TableRow>
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_weight="0.3"
+                        android:gravity="right"
+                        android:padding="5dp"
+                        android:text="@string/Battery_BMS"
+                        android:textColor="#000000"
+                        android:textSize="14sp" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="0.7"
+                        android:orientation="vertical">
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="right"
+                                android:padding="5dp"
+                                android:text="@string/quantity_of_electricity"
+                                android:textColor="#06D157"
+                                android:textSize="14sp" />
+
+                            <TextView
+                                android:id="@+id/bms_dl"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:padding="5dp"
+                                android:text="0.00%"
+                                android:textColor="#06D157"
+                                android:textSize="14sp" />
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="right"
+                                android:padding="5dp"
+                                android:text="@string/voltage"
+                                android:textColor="#06D157"
+                                android:textSize="14sp" />
+
+                            <TextView
+                                android:id="@+id/bms_dy"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:padding="5dp"
+                                android:text="0.00V"
+                                android:textColor="#06D157"
+                                android:textSize="14sp" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="right"
+                                android:padding="5dp"
+                                android:text="@string/electric_current"
+                                android:textColor="#06D157"
+                                android:textSize="14sp" />
+
+                            <TextView
+                                android:id="@+id/bms_dll"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:padding="5dp"
+                                android:text="0.00A"
+                                android:textColor="#06D157"
+                                android:textSize="14sp" />
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="right"
+                                android:padding="5dp"
+                                android:text="@string/total_power"
+                                android:textColor="#06D157"
+                                android:textSize="14sp" />
+
+                            <TextView
+                                android:id="@+id/bms_zgl"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:padding="5dp"
+                                android:text="0.00W"
+                                android:textColor="#06D157"
+                                android:textSize="14sp" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="right"
+                                android:padding="5dp"
+                                android:text="@string/MOS_temperature"
+                                android:textColor="#06D157"
+                                android:textSize="14sp" />
+
+                            <TextView
+                                android:id="@+id/bms_wd"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:padding="5dp"
+                                android:text="0°C"
+                                android:textColor="#06D157"
+                                android:textSize="14sp" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="right"
+                                android:padding="5dp"
+                                android:text="@string/maximum_temperature"
+                                android:textColor="#06D157"
+                                android:textSize="14sp" />
+
+                            <TextView
+                                android:id="@+id/bms_zgwd"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:padding="5dp"
+                                android:text="0°C"
+                                android:textColor="#06D157"
+                                android:textSize="14sp" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="right"
+                                android:padding="5dp"
+                                android:text="@string/minimum_temperature"
+                                android:textColor="#06D157"
+                                android:textSize="14sp" />
+
+                            <TextView
+                                android:id="@+id/bms_zdwd"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:padding="5dp"
+                                android:text="0°C"
+                                android:textColor="#06D157"
+                                android:textSize="14sp" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="right"
+                                android:padding="5dp"
+                                android:text="@string/BMS_system_status"
+                                android:textColor="#06D157"
+                                android:textSize="14sp" />
+
+                            <TextView
+                                android:id="@+id/bms_zt"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:padding="5dp"
+                                android:text="/"
+                                android:textColor="#06D157"
+                                android:textSize="14sp" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="right"
+                                android:padding="5dp"
+                                android:text="@string/BMS_single_string_maximum_voltage"
+                                android:textColor="#06D157"
+                                android:textSize="14sp" />
+
+                            <TextView
+                                android:id="@+id/bms_zgdy"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:padding="5dp"
+                                android:text="0.00V"
+                                android:textColor="#06D157"
+                                android:textSize="14sp" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="right"
+                                android:padding="5dp"
+                                android:text="@string/BMS_single_string_minimum_voltage"
+                                android:textColor="#06D157"
+                                android:textSize="14sp" />
+
+                            <TextView
+                                android:id="@+id/bms_zddy"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:padding="5dp"
+                                android:text="0.00V"
+                                android:textColor="#06D157"
+                                android:textSize="14sp" />
+                        </LinearLayout>
+
+
+                    </LinearLayout>
+
+
+                </TableRow>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="2dp"
+                    android:layout_marginBottom="6dp"
+                    android:background="#BEBEBE" />
+
+                <TableRow>
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_weight="0.3"
+                        android:gravity="right"
+                        android:padding="5dp"
+                        android:text="@string/position_information"
+                        android:textColor="#000000"
+                        android:textSize="14sp" />
+
+                    <TextView
+                        android:id="@+id/PS"
+                        android:layout_width="0dp"
+                        android:layout_weight="0.7"
+                        android:padding="5dp"
+                        android:text="0,0,0"
+                        android:textColor="#06D157"
+                        android:textSize="14sp" />
+
+
+                </TableRow>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="2dp"
+                    android:layout_marginBottom="6dp"
+                    android:background="#BEBEBE" />
+
+                <TableRow>
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_weight="0.3"
+                        android:gravity="right"
+                        android:padding="5dp"
+                        android:text="@string/position"
+                        android:textColor="#000000"
+                        android:textSize="14sp" />
+
+                    <TextView
+                        android:id="@+id/rtkM"
+                        android:layout_width="0dp"
+                        android:layout_weight="0.7"
+                        android:padding="5dp"
+                        android:text="/"
+                        android:textColor="#06D157"
+                        android:textSize="14sp" />
+
+
+                </TableRow>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="2dp"
+                    android:layout_marginBottom="6dp"
+                    android:background="#BEBEBE" />
+
+                <TableRow>
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_weight="0.3"
+                        android:gravity="right"
+                        android:padding="5dp"
+                        android:text="@string/Left_motor"
+                        android:textColor="#000000"
+                        android:textSize="14sp" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="0.7"
+                        android:orientation="vertical">
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="right"
+                                android:padding="5dp"
+                                android:text="@string/speed"
+                                android:textColor="#06D157"
+                                android:textSize="14sp" />
+
+                            <TextView
+                                android:id="@+id/LMS"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:padding="5dp"
+                                android:text="0.0"
+                                android:textColor="#06D157"
+                                android:textSize="14sp" />
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="right"
+                                android:padding="5dp"
+                                android:text="@string/voltage"
+                                android:textColor="#06D157"
+                                android:textSize="14sp" />
+
+                            <TextView
+                                android:id="@+id/LMU"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:padding="5dp"
+                                android:text="0.0"
+                                android:textColor="#06D157"
+                                android:textSize="14sp" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="right"
+                                android:padding="5dp"
+                                android:text="@string/electric_current"
+                                android:textColor="#06D157"
+                                android:textSize="14sp" />
+
+                            <TextView
+                                android:id="@+id/LMI"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:padding="5dp"
+                                android:text="0.0"
+                                android:textColor="#06D157"
+                                android:textSize="14sp" />
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="right"
+                                android:padding="5dp"
+                                android:text="@string/state"
+                                android:textColor="#06D157"
+                                android:textSize="14sp" />
+
+                            <TextView
+                                android:id="@+id/LMST"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:padding="5dp"
+                                android:text="0.0"
+                                android:textColor="#06D157"
+                                android:textSize="14sp" />
+                        </LinearLayout>
+
+
+                    </LinearLayout>
+
+                </TableRow>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="2dp"
+                    android:layout_marginBottom="6dp"
+                    android:background="#BEBEBE" />
+
+                <TableRow>
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_weight="0.3"
+                        android:gravity="right"
+                        android:padding="5dp"
+                        android:text="@string/Right_motor"
+                        android:textColor="#000000"
+                        android:textSize="14sp" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="0.7"
+                        android:orientation="vertical">
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="right"
+                                android:padding="5dp"
+                                android:text="@string/speed"
+                                android:textColor="#06D157"
+                                android:textSize="14sp" />
+
+                            <TextView
+                                android:id="@+id/RMS"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:padding="5dp"
+                                android:text="0.0"
+                                android:textColor="#06D157"
+                                android:textSize="14sp" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="right"
+                                android:padding="5dp"
+                                android:text="@string/voltage"
+                                android:textColor="#06D157"
+                                android:textSize="14sp" />
+
+                            <TextView
+                                android:id="@+id/RMU"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:padding="5dp"
+                                android:text="0.0"
+                                android:textColor="#06D157"
+                                android:textSize="14sp" />
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="right"
+                                android:padding="5dp"
+                                android:text="@string/electric_current"
+                                android:textColor="#06D157"
+                                android:textSize="14sp" />
+
+                            <TextView
+                                android:id="@+id/RMI"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:padding="5dp"
+                                android:text="p.p"
+                                android:textColor="#06D157"
+                                android:textSize="14sp" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="right"
+                                android:padding="5dp"
+                                android:text="@string/state"
+                                android:textColor="#06D157"
+                                android:textSize="14sp" />
+
+                            <TextView
+                                android:id="@+id/RMST"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:padding="5dp"
+                                android:text="0.0"
+                                android:textColor="#06D157"
+                                android:textSize="14sp" />
+                        </LinearLayout>
+
+
+                    </LinearLayout>
+
+                </TableRow>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="2dp"
+                    android:layout_marginBottom="6dp"
+                    android:background="#BEBEBE" />
+
+                <TableRow>
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_weight="0.3"
+                        android:gravity="right"
+                        android:padding="5dp"
+                        android:text="@string/temperature"
+                        android:textColor="#000000"
+                        android:textSize="14sp" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_weight="0.7"
+                        android:padding="5dp">
+                        <TextView
+                            android:id="@+id/temperature"
+                            android:text="/ "
+                            android:layout_width="wrap_content"
+                            android:layout_height="match_parent"
+                            android:textColor="#06D157"
+                            android:textSize="14sp"
+                            ></TextView>
+                        <TextView
+                            android:text=" ℃"
+                            android:layout_width="wrap_content"
+                            android:layout_height="match_parent"
+                            android:textColor="#06D157"
+                            android:textSize="14sp"
+                            ></TextView>
+
+
+                    </LinearLayout>
+
+            </TableRow>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="2dp"
+                android:layout_marginBottom="6dp"
+                android:background="#BEBEBE" />
+
+            <TableRow>
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_weight="0.3"
+                    android:gravity="right"
+                    android:padding="5dp"
+                    android:text="@string/humidity"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_weight="0.7"
+                    android:padding="5dp">
+                    <TextView
+                        android:id="@+id/humidity"
+                        android:text="/ "
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:textColor="#06D157"
+                        android:textSize="14sp"
+                        ></TextView>
+                    <TextView
+                        android:text=" %RH"
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:textColor="#06D157"
+                        android:textSize="14sp"
+                        ></TextView>
+
+
+                </LinearLayout>
+
+            </TableRow>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="2dp"
+                android:layout_marginBottom="6dp"
+                android:background="#BEBEBE" />
+
+            <TableRow>
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_weight="0.3"
+                    android:gravity="right"
+                    android:padding="5dp"
+                    android:text="@string/nh3"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_weight="0.7"
+                    android:padding="5dp">
+                    <TextView
+                        android:id="@+id/nh3"
+                        android:text="/ "
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:textColor="#06D157"
+                        android:textSize="14sp"
+                        ></TextView>
+                    <TextView
+                        android:text=" PPM"
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:textColor="#06D157"
+                        android:textSize="14sp"
+                        ></TextView>
+
+
+                </LinearLayout>
+
+            </TableRow>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="2dp"
+                android:layout_marginBottom="6dp"
+                android:background="#BEBEBE" />
+
+            <TableRow>
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_weight="0.3"
+                    android:gravity="right"
+                    android:padding="5dp"
+                    android:text="@string/co2"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_weight="0.7"
+                    android:padding="5dp">
+                    <TextView
+                        android:id="@+id/co2"
+                        android:text="/ "
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:textColor="#06D157"
+                        android:textSize="14sp"
+                        ></TextView>
+                    <TextView
+                        android:text=" PPM"
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:textColor="#06D157"
+                        android:textSize="14sp"
+                        ></TextView>
+
+
+                </LinearLayout>
+
+
+            </TableRow>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="2dp"
+                android:layout_marginBottom="6dp"
+                android:background="#BEBEBE" />
+
+            <TableRow>
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_weight="0.3"
+                    android:gravity="right"
+                    android:padding="5dp"
+                    android:text="@string/h2s"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_weight="0.7"
+                    android:padding="5dp">
+                    <TextView
+                        android:id="@+id/h2s"
+                        android:text="/ "
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:textColor="#06D157"
+                        android:textSize="14sp"
+                        ></TextView>
+                    <TextView
+                        android:text=" PPM"
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:textColor="#06D157"
+                        android:textSize="14sp"
+                        ></TextView>
+
+
+                </LinearLayout>
+
+
+            </TableRow>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="2dp"
+                android:layout_marginBottom="6dp"
+                android:background="#BEBEBE" />
+
+        </TableLayout>
+    </ScrollView>
+
+
+</TableLayout>
+
+    </LinearLayout>
+
+
+
+</LinearLayout>

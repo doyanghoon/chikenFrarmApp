@@ -1,0 +1,163 @@
+<resources>
+    <string name="app_name">sweetAi</string>
+    <string name="app_username">用户名</string>
+    <string name="app_passworld">密码</string>
+    <string name="app_login">登录</string>
+    <string name="app_language">语言</string>
+
+    <string name="operation_Set_Start_Point">设置起始点</string>
+    <string name="operation_start">启动</string>
+    <string name="operation_pause">暂停</string>
+    <string name="operation_continue">继续</string>
+    <string name="operation_end">结束</string>
+    <string name="operation_startScan">开始扫描</string>
+    <string name="operation_endScan">结束扫描</string>
+    <string name="operation_plan">规划路线</string>
+    <string name="operation_border">画边框</string>
+    <string name="operation_obstacles">画障碍物</string>
+    <string name="drawing_borders_ing">画边框ING</string>
+    <string name="drawing_obstacles_ing">画障碍物ING</string>
+
+    <string name="operation_save">保存</string>
+
+    <string name="operation_edit">编辑模式</string>
+    <string name="operation_drivingMode">驾驶模式</string>
+    <string name="running_state">运行状态</string>
+    <string name="feedback_log">反馈日志</string>
+
+    <string name="request_failed">请求失败!</string>
+    <string name="save_suceess">保存成功！</string>
+    <string name="login_succeeded">登录成功!</string>
+    <string name="login_error">登录失败!</string>
+    <string name="new_input">请输入账号和密码！</string>\
+    <string name="plan">请先至少画出边框!</string>
+    <string name="draw_plan">请先画边框和障碍物后规划!</string>
+    <string name="range">超出范围!</string>
+    <string name="map_empty">不能为空!</string>
+    <string name="map_isPas">两次输入的密码不一致!</string>
+    <string name="range_value">请输入正确范围值!</string>
+
+    <string name="my_device">我的设备</string>
+    <string name="cancel">取消</string>
+    <string name="sure">确定</string>
+    <string name="map_name">请输入地图名称...</string>
+    <string name="is_map">设备与当前地图不符,是否设置成当前地图？</string>
+    <string name="Old_password">旧密码</string>
+    <string name="new_password">新密码</string>
+    <string name="new1_password">确认新密码</string>
+    <string name="Starting_please_wait">正在启动中,请稍候...</string>
+
+    <string name="change_psd">请旧输入密码!</string>
+    <string name="change_newPsd">请输入新密码!</string>
+    <string name="change_newPsdAgain">请再一次收入密码!</string>
+
+    <string name="modify">修改成功!</string>
+
+    <string name="account_number">账号：</string>
+    <string name="language_switching">语言切换</string>
+    <string name="change_password">修改密码</string>
+    <string name="log_out">退出登陆</string>
+
+    <string name="Event_Name">事件名称</string>
+    <string name="Event_content">事件内容</string>
+    <string name="time">时间</string>
+
+    <string name="memory_footprint">内存占用:</string>
+    <string name="Battery_BMS">电池BMS:</string>
+    <string name="position_information">位置信息:</string>
+    <string name="position">定位模式:</string>
+    <string name="Left_motor">左电机:</string>
+    <string name="Right_motor">右电机:</string>
+    <string name="quantity_of_electricity">电量:</string>
+    <string name="voltage">电压:</string>
+    <string name="electric_current">电流:</string>
+    <string name="total_power">总功率:</string>
+    <string name="MOS_temperature">mos温度:</string>
+    <string name="maximum_temperature">最高温度:</string>
+    <string name="minimum_temperature">最低温度:</string>
+    <string name="BMS_system_status">BMS系统状态:</string>
+    <string name="BMS_single_string_maximum_voltage">BMS单串最高电压:</string>
+    <string name="BMS_single_string_minimum_voltage">BMS单串最低电压:</string>
+    <string name="speed">速度:</string>
+    <string name="state">状态:</string>
+    <string name="temperature">温度:</string>
+    <string name="humidity">湿度:</string>
+    <string name="nh3">氨气:</string>
+    <string name="co2">二氧化碳:</string>
+    <string name="h2s">硫化氢:</string>
+    <string name="motorOn">使能</string>
+
+    <string name="loading">正在加载中...</string>
+
+    <string name="successfully_planned">规划成功!</string>
+    <string name="operation_failed">操作失败!</string>
+    <string name="format_error">格式错误!</string>
+    <string name="control_timeout">控制超时!</string>
+
+    <string name="Planning_parameters">规划参数</string>
+    <string name="Vehicle_width">车宽度:</string>
+    <string name="Distance_from_the_edge">离边距离:</string>
+    <string name="line_space">行间距:</string>
+    <string name="minimum_turning_radius">最小转弯半径:</string>
+
+    <string name="Tips">温馨提示</string>
+
+
+
+    <string name="err_message1">服务器返回错误：502 Bad Gateway</string>
+    <string name="no_moment">暂无数据!</string>
+    <string name="Setting_successful">设置成功！</string>
+    <string name="Setting_err">设置失败！</string>
+    <string name="Map_format_error">地图格式错误！</string>
+    <string name="Map_download_failed">地图下载失败！</string>
+    <string name="start_framing">开始画边框</string>
+    <string name="start_drawing_obstacles">开始画障碍物</string>
+    <string name="Start_scanning_the_map">开始扫描地图下发</string>
+    <string name="construction_process">建图中...</string>
+    <string name="scanning_map">开始扫描地图成功!</string>
+    <string name="Failed_scanning_map">开始扫描地图失败!</string>
+    <string name="Frequent_operation">操作频繁!</string>
+    <string name="map_duplicate">上传地图名称重复!</string>
+    <string name="Scan_completed_successfully">扫描结束成功!</string>
+    <string name="Scan_completed_failed">扫描结束失败！</string>
+    <string name="Set_distribution">设置起始点下发</string>
+    <string name="Successfully_starting_point">设置起始点成功!</string>
+    <string name="error_starting_point">设置起始点失败!</string>
+    <string name="Start_issuing">启动下发</string>
+    <string name="Startup_successful">启动成功！</string>
+    <string name="Startup_failed">启动失败！</string>
+    <string name="Suspend_distribution">暂停下发</string>
+    <string name="Pause_successful">暂停成功！</string>
+    <string name="Pause_failed">暂停失败！</string>
+    <string name="Continue_distribute">继续下发</string>
+    <string name="Continue_succeed">继续成功！</string>
+    <string name="Continue_error">继续失败！</string>
+    <string name="End_distribution">结束下发</string>
+    <string name="End_successfully">结束成功！</string>
+    <string name="End_successfully1">使能成功！</string>
+    <string name="End_failed1">使能失败!</string>
+    <string name="End_failed">结束失败！</string>
+    <string name="Upward_issuance">上升下发</string>
+    <string name="Ascending_successfully">上升成功！</string>
+    <string name="Rise_failed">上升失败！</string>
+    <string name="Keep_issuing">保持下发</string>
+    <string name="Maintain_success">保持成功!</string>
+    <string name="Keep_failing">保持失败!</string>
+    <string name="Decreased_issuance">下降下发</string>
+    <string name="Successfully_descended">下降成功！</string>
+    <string name="error_descended">下降失败！</string>
+    <string name="Start_motor_issue">开启电机下发</string>
+    <string name="Successfully_started_motor">开启电机成功！</string>
+    <string name="Faile_start_motor">开启电机失败！</string>
+    <string name="Stop_motor_issuing">停止电机下发</string>
+    <string name="Successfully_stopped_motor">停止电机成功！</string>
+    <string name="Stop_motor_failed">停止电机失败！</string>
+    <string name="range_plan">请输入范围 0.2 - 2.0(m)</string>
+    <string name="range1_plan">最多保留两位小数</string>
+    <string name="range2_plan">请输入有效数字</string>
+    <string name="Planning_failed">规划失败！</string>
+    <string name="Save_failed">保存失败！</string>
+    <string name="Modification_failed">修改失败！</string>
+
+    <string name="draw_border_obstacle">请先编辑边框或者障碍物!</string>
+</resources>
